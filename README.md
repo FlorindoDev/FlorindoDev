@@ -19,13 +19,14 @@
 
 ## University Projects
 - [OutfitTransformer](https://github.com/FlorindoDev/OutfitTransformer) - Model for Compatibility Prediction and Complementary Item Retrieval on Outfits
+- [RacingDNA](https://github.com/FlorindoDev/RacingDNA) - Racing statistics platform
+- [Deep Learning](https://github.com/FlorindoDev/NNDL) - FCNN e CNN implementation from scratch in python
+- [DeepLearning_FrameWork](https://github.com/FlorindoDev/DeepLearning_FrameWork) - Neural network framework built from scratch in C with automatic differentiation(autograd)
 - [ASD Project](https://github.com/FlorindoDev/Laboratorio-Algoritmi-e-Strutture-dati-) - Advanced algorithms and data structures
 - [FandomWiki](https://github.com/FlorindoDev/SoftwereWiki) - Collaborative wiki platform
 - [DietiEstates25](https://github.com/FlorindoDev/DietiEstates25) - Real estate management system
 - [TelefonoSenzaFili](https://github.com/FlorindoDev/TelefonoSenzaFili) - Wireless communication simulation
 - [Meme Museum](https://github.com/FlorindoDev/MemeMuseum) - Digital museum for internet culture
-- [RacingDNA](https://github.com/FlorindoDev/RacingDNA) - Racing statistics platform
-- [Deep Learning](https://github.com/FlorindoDev/NNDL) - FCNN e CNN implementation
 - [Robotic Arm](https://github.com/FlorindoDev/Recorder-VR-Isaac) - Move robotic arm with VR and record movements
 
 ## Personal Projects
